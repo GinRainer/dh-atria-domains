@@ -1,0 +1,51 @@
+{
+  "id": "dh-atria-domains",
+  "title": "Каркас Атрии - Домены",
+  "description": "Элементальные домены для Daggerheart и перевод карт через Babele.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14.364",
+    "verified": "14.370"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "languages": [
+    {
+      "lang": "ru",
+      "name": "Русский",
+      "path": "lang/ru.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "packs": [
+    {
+      "name": "domain-cards",
+      "label": "Карты доменов Атрии",
+      "path": "packs/domain-cards",
+      "type": "Item",
+      "system": "daggerheart"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "daggerheart",
+        "type": "system",
+        "compatibility": {
+          "minimum": "2.13.0"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "babele",
+        "type": "module"
+      }
+    ]
+  }
+}
