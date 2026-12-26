@@ -2,7 +2,7 @@
   "id": "dh-atria-domains",
   "title": "Каркас Атрии - Домены",
   "description": "Элементальные домены для Daggerheart (Homebrew) и перевод карт через Babele.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "compatibility": { "minimum": "14.364", "verified": "14.370" },
   "esmodules": ["scripts/main.mjs"],
   "languages": [

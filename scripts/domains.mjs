@@ -21,7 +21,7 @@ export const DOMAINS = {
     blood: elemental('droplets', '#a40404', { aspectOf: ['water', 'life'] }),
     flesh: elemental('fleshy-mass', '#760505', { aspectOf: ['life'] }),
     death: elemental('death-note', '#33622d', { aspectOf: ['life', 'darkness'] }),
-    ice: elemental('ice', '#8fd3e8', { aspectOf: ['air', 'water'], invertText: true }),
+    ice: elemental('frostfire', '#28d0e6', { aspectOf: ['air', 'water'], invertText: true }),
     tact: basic('caesar', '#9378f2'),
     dusk: basic('hood', '#330c46'),
     dare: basic('dagger-rose', '#861869')
@@ -77,13 +77,16 @@ export function mergeDomains(moduleId, settings, { overwrite = false } = {}) {
     for (const id of Object.keys(DOMAINS)) {
         const current = settings.domains[id];
         const fresh = build(moduleId, id);
+        // Лёд из версии 0.2.0 заменён на Хлад: обновляем уже сохранённый домен.
+        const outdated = current?.src === `modules/${moduleId}/icons/ice.svg`;
+        const replace = overwrite || outdated;
         const same =
             current &&
             current.elemental === fresh.elemental &&
             foundry.utils.equals(current.aspectOf, fresh.aspectOf);
-        if (same && !overwrite) continue;
+        if (same && !replace) continue;
         const data =
-            current && !overwrite
+            current && !replace
                 ? { ...current, elemental: fresh.elemental, aspectOf: fresh.aspectOf }
                 : fresh;
         settings.updateSource({ [`domains.${id}`]: data });
