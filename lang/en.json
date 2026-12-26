@@ -2,8 +2,8 @@
     "ATRIA": {
         "Domain": {
             "fire": {
-                "label": "Fire",
-                "description": "Fire cannot stand still. It lives while there is something to burn and answers those unafraid to move with it: it warms, cleanses and devours with equal appetite."
+                "label": "Flame",
+                "description": "Flame cannot stand still. It lives while there is something to burn and answers those unafraid to move with it: it warms, cleanses and devours with equal appetite."
             },
             "water": {
                 "label": "Water",
@@ -21,46 +21,66 @@
                 "label": "Earth",
                 "description": "Earth holds everyone and is in no hurry to answer anyone. Its strength is support: the stone underfoot, old foundations, a patience that outlasts any storm."
             },
-            "life": {
-                "label": "Life",
-                "description": "Life is stubborn: it breaks through stone and reaches for any warmth. Wherever things breathe, grow and fight for another day, there is something to draw on."
-            },
-            "death": {
-                "label": "Death",
-                "description": "Death takes nothing before its time; it receives. The silence after the last breath is not empty: those who know how to listen find in it the strength of the departed."
-            },
-            "flesh": {
-                "label": "Flesh",
-                "description": "Flesh can be studied, stitched and remade. To one who knows it, it is neither mystery nor relic but living material that obeys attentive hands."
-            },
-            "blood": {
-                "label": "Blood",
-                "description": "Blood is a price paid with oneself. It holds memory, kinship and pain, and the more of it is spilled, the louder it speaks."
+            "cosmos": {
+                "label": "Fate",
+                "description": "The stars give no orders, but the lot is already cast. Fate is generous and mocking: it gives much and at once decides whether that will be a boon or a burden."
             },
             "spirit": {
-                "label": "Spirit",
-                "description": "The spirit is unseen, yet it is what keeps the body standing. Will, feeling and doubt leave traces in the world, and the sensitive can draw even from another's breaking."
-            },
-            "light": {
-                "label": "Light",
-                "description": "Light does not argue with darkness; it simply kindles. Hope feeds it, and the worse things grow, the brighter those who have not let go of it can blaze."
+                "label": "Will",
+                "description": "Will is unseen, yet it is what keeps the body standing. Feeling and doubt leave traces in the world, and the sensitive can draw even from another's breaking."
             },
             "darkness": {
                 "label": "Darkness",
                 "description": "Darkness shows nothing and forgets nothing. It keeps what has been lived through and thickens around fear, opening to those who can look without turning away."
             },
+            "light": {
+                "label": "Light",
+                "description": "Light does not argue with darkness; it simply kindles. Hope feeds it, and the worse things grow, the brighter those who have not let go of it can blaze."
+            },
+            "life": {
+                "label": "Life",
+                "description": "Life is stubborn: it breaks through stone and reaches for any warmth. Wherever things breathe, grow and fight for another day, there is something to draw on."
+            },
             "space": {
-                "label": "Space (Gates)",
+                "label": "Gate",
                 "description": "There is always a door between here and there, even when unseen. Every step stretches space, and a traveller who never stands still learns to fold it to their own measure."
             },
             "time": {
                 "label": "Time",
                 "description": "Time piles up unnoticed: in every action, every tick of a countdown, every long labor. Whoever can count it may one day spend all they have saved at once."
             },
-            "cosmos": {
-                "label": "Cosmos (Fate)",
-                "description": "The stars give no orders, but the lot is already cast. Fate is generous and mocking: it gives much and at once decides whether that will be a boon or a burden."
+            "blood": {
+                "label": "Blood",
+                "description": "Blood is a price paid with oneself. It holds memory, kinship and pain, and the more of it is spilled, the louder it speaks."
+            },
+            "flesh": {
+                "label": "Flesh",
+                "description": "Flesh can be studied, stitched and remade. To one who knows it, it is neither mystery nor relic but living material that obeys attentive hands."
+            },
+            "death": {
+                "label": "Death",
+                "description": "Death takes nothing before its time; it receives. The silence after the last breath is not empty: those who know how to listen find in it the strength of the departed."
+            },
+            "tact": {
+                "label": "Tact",
+                "description": "Tact is knowing what to say at the right moment and when to stay silent. Whoever reads the other person wins without drawing a weapon."
+            },
+            "dusk": {
+                "label": "Dusk",
+                "description": "Dusk lies where the eye no longer trusts what it sees. It shelters the patient and those who strike before they are noticed."
+            },
+            "dare": {
+                "label": "Dare",
+                "description": "Dare waits for no permission. It steps first, takes risks with style and beats those who hesitate too long."
             }
+        },
+        "AspectOf": "Aspect of",
+        "Aspects": "Aspects of this domain",
+        "Limit": {
+            "name": "Elemental domain limit",
+            "hint": "How many elemental domains a character may have.",
+            "reached": "Elemental domain limit reached: {limit}.",
+            "blocked": "Elemental domain limit reached"
         }
     }
 }
